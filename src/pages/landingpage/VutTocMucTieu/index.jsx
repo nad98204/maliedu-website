@@ -73,7 +73,7 @@ const modules = [
     number: "01",
     title: "Tại Sao Mục Tiêu Bạn Cứ Mãi Dang Dở? Bạn Đang Sai Ở Đâu?",
     localImage: "/assets/landing/chinh-phuc-muc-tieu/module1.png",
-    fallbackImage: "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1782134460288-618734151-Bu-i-1-T-I-SAO-M-C-TI-U-B-N-C--M-I-DANG-D--B-N--ANG-SAI-----U.jpg",
+    fallbackImage: "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1782134460288-618734151-Bu-i-1-T-I-SAO-M-C-TI-U-B-N-C--M-I-DANG-D--B-N--ANG-SAI-----U.jpg",
     lessons: [
       "5 yếu tố khiến 90% mọi người thất bại khi chinh phục mục tiêu",
       "Phương pháp xử lý 5 vấn đề trên",
@@ -84,7 +84,7 @@ const modules = [
     number: "02",
     title: "Thiết Lập Bức Tranh Mục Tiêu Đầy Cảm Hứng Từ Tận Trong Tiềm Thức",
     localImage: "/assets/landing/chinh-phuc-muc-tieu/module2.png",
-    fallbackImage: "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1782139719990-41206163-Bu-i-2-THI-T-L-P-B-C-TRANH-M-C-TI-U---Y-C-M-H-NG-T--T-N-TRONG-TI-M-TH-C-2.jpg",
+    fallbackImage: "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1782139719990-41206163-Bu-i-2-THI-T-L-P-B-C-TRANH-M-C-TI-U---Y-C-M-H-NG-T--T-N-TRONG-TI-M-TH-C-2.jpg",
     lessons: [
       "Nguyên lý Cân Bằng Bánh Xe Cuộc đời",
       "Tìm gốc cảm xúc thiết lập mục tiêu",
@@ -95,7 +95,7 @@ const modules = [
     number: "03",
     title: "Kỷ Luật Bằng Tiềm Thức",
     localImage: "/assets/landing/chinh-phuc-muc-tieu/module3.png",
-    fallbackImage: "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1782134462798-592287680-Bu-i-3-K--Lu-t-B-ng-Ti-m-Th-c-m-thanh.jpg",
+    fallbackImage: "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1782134462798-592287680-Bu-i-3-K--Lu-t-B-ng-Ti-m-Th-c-m-thanh.jpg",
     lessons: [
       "Nhận diện những mô thức sai khiến ta không thể kỷ luật được lâu",
       "Cài đặt lập trình thói quen kỷ luật từ tiềm thức",
@@ -150,7 +150,7 @@ const coaches = [
     name: "Mong Coaching",
     subtitle: "Nhà đào tạo & Huấn luyện",
     role: "Chuyên gia Luật Hấp Dẫn & Kích hoạt Tiềm Thức",
-    image: "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1782141836382-308577835-505393465-122137320068616236-3602726724362190836-n.jpg",
+    image: "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1782141836382-308577835-505393465-122137320068616236-3602726724362190836-n.jpg",
     bio: "Với lộ trình đào tạo và huấn luyện rõ ràng, hiệu quả, Mong Coaching hiện là một trong những nhà sáng tạo nội dung và tổ chức đào tạo về Luật Hấp Dẫn hàng đầu tại Việt Nam, giúp hàng ngàn học viên chuyển hóa và chinh phục các mục tiêu cuộc sống.",
     details: [
       ["Thế mạnh cốt lõi", "Khả năng đơn giản hóa các quy luật vũ trụ, đi sâu vào bản chất của \"Tần Số Rung Động Cảm Xúc\" thay vì những câu tuyên bố sáo rỗng. Anh chuyên giúp học viên bẻ gãy các rào cản tâm lý để kích hoạt tư duy tài chính tích cực và ứng dụng Luật Hấp Dẫn một cách thực tế, ra kết quả ngay."],
@@ -163,7 +163,7 @@ const coaches = [
     name: "Nguyễn Mong Thành",
     subtitle: "Nhà đào tạo & Huấn luyện",
     role: "Chuyên gia Coaching Tâm Thức - Diễn giả truyền cảm hứng",
-    image: "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1782141835659-987112338-488687318-3086001678220451-8119727030914301333-n.jpg",
+    image: "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1782141835659-987112338-488687318-3086001678220451-8119727030914301333-n.jpg",
     bio: "Với hơn 7 năm kinh nghiệm thực chiến trong lĩnh vực đào tạo và huấn luyện, hiện đang giữ vai trò Giám Đốc Đào Tạo & Huấn Luyện tại Công ty Cổ phần Đào tạo và Tư vấn MALI, Nguyễn Mong Thành là một người đồng hành tin cậy trên hành trình đánh thức tiềm năng và chuyển hóa tâm thức của hàng ngàn học viên.",
     details: [
       ["Thế mạnh cốt lõi", "Chuyên sâu về Coaching Tâm Thức, định hướng Mục Tiêu, tái kết nối Mối Quan Hệ và ứng dụng quy luật của Vũ trụ (Luật Hấp Dẫn) để giúp học viên kiến tạo một cuộc sống bình an, hạnh phúc và thịnh vượng từ gốc rễ."],

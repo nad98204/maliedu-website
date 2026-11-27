@@ -66,7 +66,7 @@ test('course video survives delayed data and stalled events', { timeout: 120000 
     await server.listen();
     browser = await puppeteer.launch({ channel: 'chrome', headless: true });
     const origin = `http://127.0.0.1:${server.httpServer.address().port}`;
-    const open = async ({ source = '', provider = 's3', mode, expectError = false } = {}) => {
+    const open = async ({ source = '', provider = 's3', mode, expectError = false, holdMedia = false } = {}) => {
       const page = await browser.newPage();
       await page.evaluateOnNewDocument(({ source, provider, mode }) => {
         window.__source = source;
@@ -93,9 +93,10 @@ test('course video survives delayed data and stalled events', { timeout: 120000 
         const schedule = window.setTimeout.bind(window);
         window.setTimeout = (callback, ms, ...args) => schedule(callback, ms === 20000 ? 500 : ms, ...args);
       }, { source, provider, mode });
-      if (provider === 'youtube') {
+      if (provider === 'youtube' || holdMedia) {
         await page.setRequestInterception(true);
         page.on('request', request => {
+          if (holdMedia && request.resourceType() === 'media') return;
           if (request.url().startsWith('https://www.youtube-nocookie.com/')) {
             return void request.respond({ status: 200, contentType: 'text/html', body: '<a id="watch" href="https://www.youtube.com/watch?v=M7lc1UVf-VE" target="_blank">YouTube</a>' });
           }
@@ -106,6 +107,12 @@ test('course video survives delayed data and stalled events', { timeout: 120000 
       await page.waitForSelector(expectError ? 'button' : provider === 'youtube' ? (mode === 'external' ? '[data-youtube-external]' : 'iframe') : 'video');
       return page;
     };
+    await t.test('existing Long Vân lessons request the working S3 hostname', async () => {
+      const objectPath = '/video-khoa-hoc/videos/Nguy%C3%AAn%20L%C3%BD%202.mp4?versionId=lesson';
+      const page = await open({ source: `https://s3-hn1-api.longvan.vn${objectPath}`, holdMedia: true });
+      assert.equal(await page.$eval('video', video => video.src), `https://s3-hn1-r1.longvan.net${objectPath}`);
+      await page.close();
+    });
     await t.test('slow initial load keeps the media element available to recover', async () => {
       const page = await open();
       await new Promise(resolve => setTimeout(resolve, 800));

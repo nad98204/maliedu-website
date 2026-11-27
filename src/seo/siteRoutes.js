@@ -1,11 +1,11 @@
 export const SITE_NAME = "Mali Edu";
 export const SITE_URL = "https://luathapdan.vn";
 export const DEFAULT_IMAGE =
-  "https://s3-hn1-api.longvan.vn/video-khoa-hoc/videos/1776223771769-356869318-FULL-SIZE.png";
+  "https://s3-hn1-r1.longvan.net/video-khoa-hoc/videos/1776223771769-356869318-FULL-SIZE.png";
 export const HOME_HERO_DESKTOP_IMAGE =
-  "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1774348111011-393495537-Kh-i-Th-ng-D-ng-Ti-n.jpg";
+  "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1774348111011-393495537-Kh-i-Th-ng-D-ng-Ti-n.jpg";
 export const HOME_HERO_MOBILE_IMAGE =
-  "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1774348127595-758266429-Kh-i-Th-ng-D-ng-Ti-n-Mobile.jpg";
+  "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1774348127595-758266429-Kh-i-Th-ng-D-ng-Ti-n-Mobile.jpg";
 
 export const INDEX_ROBOTS =
   "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1";
@@ -114,7 +114,7 @@ export const ROUTE_SEO = {
       description:
         "Khám phá bí mật thu hút tài chính và giải phóng tắc nghẽn năng lượng tiền bạc cùng Mali Edu.",
       image:
-        "https://s3-hn1-api.longvan.vn/video-khoa-hoc/videos/1777910467237-372116712-banner-optimized.jpg",
+        "https://s3-hn1-r1.longvan.net/video-khoa-hoc/videos/1777910467237-372116712-banner-optimized.jpg",
       url: "/dao-tao/khoi-thong-dong-tien",
     },
     "0.8",
@@ -183,7 +183,7 @@ export const ROUTE_SEO = {
     description:
       "Chương trình Khơi Thông Dòng Tiền dành cho cộng đồng đồng hành cùng Mali Edu.",
     image:
-      "https://s3-hn1-api.longvan.vn/video-khoa-hoc/videos/1777910467237-372116712-banner-optimized.jpg",
+      "https://s3-hn1-r1.longvan.net/video-khoa-hoc/videos/1777910467237-372116712-banner-optimized.jpg",
     url: "/dao-tao/khoi-thong-dong-tien-leader",
     robots: INDEX_ROBOTS,
     sitemap: false,
@@ -193,7 +193,7 @@ export const ROUTE_SEO = {
     description:
       "Chương trình Khơi Thông Dòng Tiền dành cho cộng đồng đối tác thương hiệu Mali Edu.",
     image:
-      "https://s3-hn1-api.longvan.vn/video-khoa-hoc/videos/1777910467237-372116712-banner-optimized.jpg",
+      "https://s3-hn1-r1.longvan.net/video-khoa-hoc/videos/1777910467237-372116712-banner-optimized.jpg",
     url: "/dao-tao/khoi-thong-dong-tien-thuonghieu",
     robots: INDEX_ROBOTS,
     sitemap: false,
@@ -282,7 +282,7 @@ export const ROUTE_SEO = {
     description:
       "Khai mở tư duy, hoá giải nghẽn tắc và thiết lập sự thông tuệ tài chính từ gốc rễ nội lực.",
     image:
-      "https://s3-hn1-api.longvan.vn/video-khoa-hoc/videos/1773736864490-976832550-D-ng-Ti-n-Th-nh-V--ng-T--B-n-Th-.png",
+      "https://s3-hn1-r1.longvan.net/video-khoa-hoc/videos/1773736864490-976832550-D-ng-Ti-n-Th-nh-V--ng-T--B-n-Th-.png",
     url: "/landing/dong-tien-thinh-vuong-tu-ban-the",
     robots: INDEX_ROBOTS,
     sitemap: false,

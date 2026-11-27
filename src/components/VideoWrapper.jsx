@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import ReactPlayer from 'react-player';
 import YouTubeLessonPlayer from './YouTubeLessonPlayer';
 import { getCourseYouTubeId, getCourseYouTubeWatchUrl, normalizeCourseVideoProvider, normalizeYouTubePlaybackMode } from '../utils/courseVideo';
+import { resolveLongVanMediaUrl } from '../utils/longVanMedia';
 import { CheckCircle, ChevronDown, ExternalLink, Lock, Play, RefreshCw, Settings, WifiOff } from 'lucide-react';
 
 const PLAYER_LOAD_TIMEOUT_MS = 20_000;
@@ -138,7 +139,7 @@ const VideoWrapper = ({
         [selectedQuality, videoUrl],
     );
     const currentUrl = videoData.qualities[selectedQuality] || videoData.default;
-    const playableUrl = getPlayableUrl(currentUrl);
+    const playableUrl = resolveLongVanMediaUrl(getPlayableUrl(currentUrl));
     const isYouTube = normalizeCourseVideoProvider(videoProvider, playableUrl) === 'youtube';
     const youtubeId = isYouTube ? getCourseYouTubeId(playableUrl) : '';
     const isExternalYouTube = isYouTube && normalizeYouTubePlaybackMode(youtubePlaybackMode) === 'external';

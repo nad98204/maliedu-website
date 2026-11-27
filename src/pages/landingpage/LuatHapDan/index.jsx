@@ -321,7 +321,7 @@ const coaches = [
     name: "Mong Coaching",
     role: "Nhà huấn luyện Luật Hấp Dẫn & Tiềm Thức",
     image:
-      "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1782141836382-308577835-505393465-122137320068616236-3602726724362190836-n.jpg",
+      "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1782141836382-308577835-505393465-122137320068616236-3602726724362190836-n.jpg",
     description:
       "Đồng hành cùng học viên làm chủ cảm xúc, nhìn lại niềm tin gốc và ứng dụng Luật Hấp Dẫn theo hướng thực tế, dễ hiểu.",
   },
@@ -329,7 +329,7 @@ const coaches = [
     name: "Nguyễn Mong Thành",
     role: "Nhà huấn luyện Coaching Tâm Thức",
     image:
-      "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1782141835659-987112338-488687318-3086001678220451-8119727030914301333-n.jpg",
+      "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1782141835659-987112338-488687318-3086001678220451-8119727030914301333-n.jpg",
     description:
       "Có hơn 7 năm kinh nghiệm đào tạo và coaching, tập trung vào mục tiêu, mối quan hệ và hành trình chuyển hóa từ bên trong.",
   },

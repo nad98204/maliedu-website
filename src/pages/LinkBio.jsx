@@ -35,7 +35,7 @@ const LinkBio = () => {
         {/* Avatar */}
         <div className="w-28 h-28 rounded-full overflow-hidden mb-4 border-2 border-gray-100 shadow-lg">
           <img 
-            src="https://s3-hn1-api.longvan.vn/video-khoa-hoc/videos/1777965254335-679939279-Avatar.jpg" 
+            src="https://s3-hn1-r1.longvan.net/video-khoa-hoc/videos/1777965254335-679939279-Avatar.jpg"
             alt="Mong Coaching" 
             className="w-full h-full object-cover"
           />

@@ -6,6 +6,7 @@ import path from 'path'
 import process from 'process'
 import { Buffer } from 'node:buffer'
 import { clientBundleSafety, isServerOnlyModule } from './scripts/client-bundle-safety.mjs'
+import { LONG_VAN_MEDIA_ORIGIN } from './src/utils/longVanMedia.js'
 
 const cloudflareApiPlugin = () => ({
   name: 'cloudflare-api',
@@ -148,7 +149,7 @@ export default defineConfig({
   server: {
     proxy: {
       '/s3-proxy': {
-        target: 'https://s3-hn1-api.longvan.vn',
+        target: LONG_VAN_MEDIA_ORIGIN,
         changeOrigin: true,
         rewrite: (path) => path.replace(/^\/s3-proxy/, '')
       }

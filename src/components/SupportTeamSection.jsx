@@ -7,7 +7,7 @@ const teamMembers = [
     role: "LEADER",
     tagline: "Dẫn dắt – Đồng hành – Giữ nhịp phát triển",
     photo:
-      "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1779205465221-26736724-Th-nh-Seven.jpg",
+      "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1779205465221-26736724-Th-nh-Seven.jpg",
     facebook: "https://facebook.com/thanhseven",
     zalo: "https://zalo.me/0355067656",
   },
@@ -17,7 +17,7 @@ const teamMembers = [
     role: "LEADER",
     tagline: "Dẫn dắt – Đồng hành – Giữ nhịp phát triển",
     photo:
-      "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1779205465942-91679980-V-n-Tr--ng.jpg",
+      "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1779205465942-91679980-V-n-Tr--ng.jpg",
     facebook: "https://facebook.com/vantruong",
     zalo: "https://zalo.me/0355067656",
   },
@@ -27,7 +27,7 @@ const teamMembers = [
     role: "LEADER",
     tagline: "Dẫn dắt – Đồng hành – Giữ nhịp phát triển",
     photo:
-      "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1779205466365-83289387---c-Tu-.jpg",
+      "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1779205466365-83289387---c-Tu-.jpg",
     facebook: "https://facebook.com/ductue",
     zalo: "https://zalo.me/0355067656",
   },

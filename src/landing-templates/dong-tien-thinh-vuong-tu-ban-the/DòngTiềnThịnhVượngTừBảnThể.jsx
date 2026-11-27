@@ -13,9 +13,9 @@ import ScrollToTop from "../../components/ScrollToTop";
 import { MALI_LOGO_URL } from "../../constants/brandAssets.js";
 
 const HERO_IMAGE =
-  "https://s3-hn1-api.longvan.vn/video-khoa-hoc/videos/1773736929295-661078967--o-Tr-ng-C--i-Gh-p-Banner.png";
+  "https://s3-hn1-r1.longvan.net/video-khoa-hoc/videos/1773736929295-661078967--o-Tr-ng-C--i-Gh-p-Banner.png";
 const BANNER_IMAGE = 
-  "https://s3-hn1-api.longvan.vn/video-khoa-hoc/videos/1773736864490-976832550-D-ng-Ti-n-Th-nh-V--ng-T--B-n-Th-.png";
+  "https://s3-hn1-r1.longvan.net/video-khoa-hoc/videos/1773736864490-976832550-D-ng-Ti-n-Th-nh-V--ng-T--B-n-Th-.png";
 const ZALO_GROUP_LINK = "https://zalo.me/g/vrop9wmdy45az0zzzquk";
 
 const heroHighlights = [

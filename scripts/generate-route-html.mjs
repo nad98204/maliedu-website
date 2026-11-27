@@ -229,7 +229,7 @@ const addRouteResources = (html, routePath) => {
     links.push('<link rel="preload" as="image" href="/assets/landing/21-ngay-long-biet-on/banner.jpg" fetchpriority="high">');
   }
   if (landing) {
-    html = html.replace(/<link\b[^>]*href="https:\/\/(?:s3-hn1-api\.longvan\.vn|fonts\.gstatic\.com|fonts\.googleapis\.com)[^"]*"[^>]*>\s*/g, "");
+    html = html.replace(/<link\b[^>]*href="https:\/\/(?:s3-hn1-r1\.longvan\.net|fonts\.gstatic\.com|fonts\.googleapis\.com)[^"]*"[^>]*>\s*/g, "");
   }
   if (landing && routePath !== "/cam-on-khoi-thong") {
     const heroImages = [[HERO_POSTER, HERO_POSTER_SRCSET, HERO_POSTER_SIZES]];

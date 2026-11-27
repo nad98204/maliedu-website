@@ -9,7 +9,7 @@ const STUDENT_VIDEOS = [
     status: "THÀNH CÔNG",
     desc: "Chia sẻ trải nghiệm chân thực và kết quả đột phá sau khi thấu hiểu quy luật Luật Hấp Dẫn.",
     views: "1.2K lượt xem",
-    videoUrl: "https://s3-hn1-api.longvan.vn/video-khoa-hoc/videos/1776243259065-371557249-V-n-Nguy-n.mp4",
+    videoUrl: "https://s3-hn1-r1.longvan.net/video-khoa-hoc/videos/1776243259065-371557249-V-n-Nguy-n.mp4",
   },
   {
     name: "Thúy Nguyệt",
@@ -17,7 +17,7 @@ const STUDENT_VIDEOS = [
     status: "BỨT PHÁ",
     desc: "Từ nghi ngờ đến tin tưởng tuyệt đối, áp dụng và nhận về kết quả tài chính vượt ngoài mong đợi.",
     views: "956 lượt xem",
-    videoUrl: "https://s3-hn1-api.longvan.vn/video-khoa-hoc/videos/1776243242346-87859924-CH--NGUY-T.mp4",
+    videoUrl: "https://s3-hn1-r1.longvan.net/video-khoa-hoc/videos/1776243242346-87859924-CH--NGUY-T.mp4",
   },
   {
     name: "Chị Phương",

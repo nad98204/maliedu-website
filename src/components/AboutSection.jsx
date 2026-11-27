@@ -29,7 +29,7 @@ const AboutSection = () => {
                     {/* Founder Image Mobile */}
                     <div className="relative mx-auto w-full max-w-[280px]">
                         <img
-                            src="https://s3-hn1-api.longvan.vn/video-khoa-hoc/videos/1773736929295-661078967--o-Tr-ng-C--i-Gh-p-Banner.png"
+                            src="https://s3-hn1-r1.longvan.net/video-khoa-hoc/videos/1773736929295-661078967--o-Tr-ng-C--i-Gh-p-Banner.png"
                             alt="Coach Mong"
                             className="w-full h-auto rounded-[32px] shadow-xl object-contain max-h-[350px]"
                         />
@@ -80,7 +80,7 @@ const AboutSection = () => {
                     <div className="relative mx-auto w-full max-w-[400px]">
                         <div className="relative">
                             <img
-                                src="https://s3-hn1-api.longvan.vn/video-khoa-hoc/videos/1773736929295-661078967--o-Tr-ng-C--i-Gh-p-Banner.png"
+                                src="https://s3-hn1-r1.longvan.net/video-khoa-hoc/videos/1773736929295-661078967--o-Tr-ng-C--i-Gh-p-Banner.png"
                                 alt="Coach Mong"
                                 className="w-full h-auto rounded-[40px] shadow-2xl object-contain max-h-[500px]"
                             />

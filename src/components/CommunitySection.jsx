@@ -1,27 +1,27 @@
 const COMMUNITY_IMAGE_URL =
-  "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1779204979511-470024008-C-ng---ng-lu-t-h-p-d-n.jpg";
+  "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1779204979511-470024008-C-ng---ng-lu-t-h-p-d-n.jpg";
 const COMMUNITY_LINK =
   "https://www.facebook.com/groups/1567840277339435";
 
 const AVATARS = [
   {
-    src: "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1779205465221-26736724-Th-nh-Seven.jpg",
+    src: "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1779205465221-26736724-Th-nh-Seven.jpg",
     initials: "AN",
   },
   {
-    src: "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1779205465942-91679980-V-n-Tr--ng.jpg",
+    src: "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1779205465942-91679980-V-n-Tr--ng.jpg",
     initials: "TU",
   },
   {
-    src: "https://s3-hn1-api.longvan.vn/video-khoa-hoc/files/1779205466365-83289387---c-Tu-.jpg",
+    src: "https://s3-hn1-r1.longvan.net/video-khoa-hoc/files/1779205466365-83289387---c-Tu-.jpg",
     initials: "MY",
   },
   {
-    src: "https://s3-hn1-api.longvan.vn/video-khoa-hoc/videos/1777965254335-679939279-Avatar.jpg",
+    src: "https://s3-hn1-r1.longvan.net/video-khoa-hoc/videos/1777965254335-679939279-Avatar.jpg",
     initials: "NG",
   },
   {
-    src: "https://s3-hn1-api.longvan.vn/video-khoa-hoc/videos/1776223771769-356869318-FULL-SIZE.png",
+    src: "https://s3-hn1-r1.longvan.net/video-khoa-hoc/videos/1776223771769-356869318-FULL-SIZE.png",
     initials: "LH",
   },
 ];
