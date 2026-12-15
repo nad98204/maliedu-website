@@ -14,7 +14,6 @@ import { getPendingGoogleRedirectIntent } from "./utils/googleAuthRedirectState"
 import { isCourseEditorPath } from './utils/courseEditorRoute';
 
 /** Chunk riêng: không cần trên funnel hideChrome hoặc tách Meta khỏi entry (giảm JS đầu tải / “unused”). */
-const Footer = lazy(() => import("./components/Footer"));
 const FacebookPixelTracker = lazy(() => import("./components/FacebookPixelTracker"));
 
 /** Lazy: gói Firebase/layout admin — không tải trên funnel / khách không vào admin. */
@@ -250,19 +249,10 @@ const AppShell = () => {
           </Routes>
         </Suspense>
       </main>
-      {!hideChrome && (
-        <>
-          {!isPlayerRoute && !location.pathname.startsWith('/admin') && (
-            <Suspense fallback={null}>
-              <BottomNav />
-            </Suspense>
-          )}
-          {!isPlayerRoute && !location.pathname.startsWith('/admin') && (
-            <Suspense fallback={null}>
-              <Footer />
-            </Suspense>
-          )}
-        </>
+      {!hideChrome && !isPlayerRoute && !location.pathname.startsWith('/admin') && (
+        <Suspense fallback={null}>
+          <BottomNav />
+        </Suspense>
       )}
     </div>
   );

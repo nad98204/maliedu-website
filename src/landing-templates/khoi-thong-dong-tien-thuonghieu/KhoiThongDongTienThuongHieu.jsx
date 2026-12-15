@@ -14,7 +14,6 @@ const KetQuaHocVien = lazy(() => import("../khoi-thong-dong-tien/sections/KetQua
 const CauChuyenNguoiSangLap = lazy(() => import("../khoi-thong-dong-tien/sections/CauChuyenNguoiSangLap"));
 const VideoHocVien = lazy(() => import("../khoi-thong-dong-tien/sections/VideoHocVien"));
 const FormDangKy = lazy(() => import("../khoi-thong-dong-tien/sections/FormDangKy"));
-const Footer = lazy(() => import("../../components/Footer"));
 
 const KhoiThongDongTienThuongHieu = ({
   targetFunnel = "thuonghieu",
@@ -87,11 +86,6 @@ const KhoiThongDongTienThuongHieu = ({
         </div>
       </div>
 
-      <LazyWhenVisible minHeight="14rem" className="mt-4">
-        <Suspense fallback={<SectionFallback className="h-40" />}>
-          <Footer />
-        </Suspense>
-      </LazyWhenVisible>
     </div>
   );
 };

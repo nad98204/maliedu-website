@@ -17,7 +17,6 @@ const LichTrinhHoc = lazy(() => import("./sections/LichTrinhHoc"));
 const KetQuaHocVien = lazy(() => import("./sections/KetQuaHocVien"));
 const CauChuyenNguoiSangLap = lazy(() => import("./sections/CauChuyenNguoiSangLap"));
 const VideoHocVien = lazy(() => import("./sections/VideoHocVien"));
-const Footer = lazy(() => import("../../components/Footer"));
 
 const KhoiThongDongTienLeader = () => {
   const seo = getRouteSeo("/dao-tao/khoi-thong-dong-tien-leader");
@@ -133,11 +132,6 @@ const KhoiThongDongTienLeader = () => {
         </section>
       </div>
 
-      <LazyWhenVisible minHeight="14rem" className="mt-4">
-        <Suspense fallback={<SectionFallback className="h-40" />}>
-          <Footer />
-        </Suspense>
-      </LazyWhenVisible>
 
       {showStickyRegistration && (
         <div hidden={isRegistrationOpen} className="fixed inset-x-0 bottom-0 z-40 border-t border-[#D4B572]/40 bg-[#FFF9EC]/95 px-4 pt-3 shadow-[0_-8px_30px_rgba(73,15,9,0.12)] backdrop-blur-md lg:hidden" style={{ paddingBottom: "max(12px, env(safe-area-inset-bottom))" }}>

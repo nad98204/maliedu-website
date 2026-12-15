@@ -7,7 +7,6 @@ import {
   PlayCircle,
   Target,
 } from "lucide-react";
-import Footer from "../../components/Footer";
 import ScrollToTop from "../../components/ScrollToTop";
 import { MALI_LOGO_URL } from "../../constants/brandAssets.js";
 
@@ -607,7 +606,6 @@ const DongTienThinhVuongTuBanThe = () => {
           </motion.div>
         </div>
       </section>
-      <Footer />
       <ScrollToTop />
     </main>
   );

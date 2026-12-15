@@ -1,5 +1,4 @@
 import React from 'react';
-import Footer from '../../components/Footer';
 import SEO from '../../components/SEO';
 import { getRouteSeo } from '../../seo/routeSeo';
 
@@ -250,10 +249,6 @@ const ThienGiaoThua = () => {
         </div>
       </div>
 
-      {/* Official Footer */}
-      <div className="relative z-20 bg-slate-950">
-        <Footer />
-      </div>
 
     </div>
   );

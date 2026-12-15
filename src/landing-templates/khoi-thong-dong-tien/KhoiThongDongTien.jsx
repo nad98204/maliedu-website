@@ -15,7 +15,6 @@ const KetQuaHocVien = lazy(() => import("./sections/KetQuaHocVien"));
 const CauChuyenNguoiSangLap = lazy(() => import("./sections/CauChuyenNguoiSangLap"));
 const VideoHocVien = lazy(() => import("./sections/VideoHocVien"));
 const FormDangKy = lazy(() => import("./sections/FormDangKy"));
-const Footer = lazy(() => import("../../components/Footer"));
 
 const KhoiThongDongTien = ({ targetFunnel, source_key, seoPath = "/dao-tao/khoi-thong-dong-tien", heroContent, painContent, audienceContent, scheduleContent, curriculumContent, founderContent, registration }) => {
   const seo = getRouteSeo(seoPath);
@@ -89,11 +88,6 @@ const KhoiThongDongTien = ({ targetFunnel, source_key, seoPath = "/dao-tao/khoi-
         </div>
       </div>
 
-      <LazyWhenVisible minHeight="14rem" className="mt-4">
-        <Suspense fallback={<SectionFallback className="h-40" />}>
-          <Footer />
-        </Suspense>
-      </LazyWhenVisible>
     </div>
   );
 };

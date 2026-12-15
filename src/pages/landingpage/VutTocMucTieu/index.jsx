@@ -23,7 +23,6 @@ import { useSearchParams } from "react-router";
 import { toast } from "react-hot-toast";
 
 import SEO from "../../../components/SEO";
-import Footer from "../../../components/Footer";
 import { submitToCRM } from "../../../services/crmService";
 import { normalizeLeadPhoneDigits } from "../../../utils/leadSearch";
 import { doc, getDoc } from 'firebase/firestore';
@@ -1273,7 +1272,6 @@ const VutTocMucTieu = () => {
         </section>
       </main>
 
-      <Footer />
 
       <style>{`
         @keyframes sticky-cta-bounce {

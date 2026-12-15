@@ -31,7 +31,6 @@ import {
   isAdminUser,
   isSuperAdminEmail,
 } from "../utils/adminAccess";
-import { MALI_LOGO_URL } from "../constants/brandAssets.js";
 import { DEFAULT_MENU_CONFIG, subscribeMenuConfig } from "../utils/menuConfigService";
 
 const COURSE_MENU_OPTIONS = [
@@ -323,17 +322,7 @@ const Header = () => {
 
       <header className="sticky top-0 z-50 bg-secret-paper/95 backdrop-blur shadow-md shadow-secret-ink/10">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="flex items-center justify-between h-16">
-            <a href="/" className="flex items-center">
-              <img
-                src={MALI_LOGO_URL}
-                alt="Mali Edu"
-                width={208}
-                height={98}
-                className="h-8 sm:h-9 lg:h-11 w-auto object-contain"
-              />
-            </a>
-
+          <div className="flex items-center justify-end h-16">
             <nav className="hidden lg:flex flex-1 items-center justify-center gap-6">
               {visibleMenuItems.map((item) => {
                 if (item.path === "/khoa-hoc") {
@@ -475,14 +464,7 @@ const Header = () => {
       {mobileOpen && (
         <div className="fixed inset-0 z-[70] bg-secret-ink/50 lg:hidden">
           <div className="absolute inset-y-0 right-0 w-full max-w-sm bg-secret-paper text-secret-ink shadow-2xl shadow-secret-ink/20 flex flex-col">
-            <div className="flex items-center justify-between px-4 py-4 border-b border-secret-ink/10">
-              <img
-                src={MALI_LOGO_URL}
-                alt="Mali Edu"
-                width={208}
-                height={98}
-                className="h-8 w-auto object-contain"
-              />
+            <div className="flex items-center justify-end px-4 py-4 border-b border-secret-ink/10">
               <button
                 type="button"
                 onClick={closeMobileMenu}
