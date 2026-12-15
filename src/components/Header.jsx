@@ -5,16 +5,12 @@ import { doc, onSnapshot } from "firebase/firestore";
 import {
   Briefcase,
   ChevronDown,
-  Facebook,
   LogIn,
   LogOut,
   Menu,
-  Music2,
-  Phone,
   Search,
   User,
   X,
-  Youtube,
   BookOpen,
   GraduationCap,
   Shield,
@@ -25,7 +21,7 @@ import {
 } from "lucide-react";
 
 import { auth, db } from "../firebase";
-import { HOTLINE, MENU_ITEMS, SOCIALS } from "../menuData";
+import { MENU_ITEMS } from "../menuData";
 import GlobalSearch from "./GlobalSearch";
 import AuthModal from "./AuthModal";
 import { logoutSession } from "../utils/sessionService";
@@ -37,12 +33,6 @@ import {
 } from "../utils/adminAccess";
 import { MALI_LOGO_URL } from "../constants/brandAssets.js";
 import { DEFAULT_MENU_CONFIG, subscribeMenuConfig } from "../utils/menuConfigService";
-
-const SOCIAL_LINKS = [
-  { name: "Facebook", href: SOCIALS.facebook, Icon: Facebook },
-  { name: "TikTok", href: SOCIALS.tiktok, Icon: Music2 },
-  { name: "Youtube", href: SOCIALS.youtube, Icon: Youtube },
-];
 
 const COURSE_MENU_OPTIONS = [
   {
@@ -223,27 +213,7 @@ const Header = () => {
   return (
     <div className="w-full" data-security-revision="2026-07-31">
       <div className="bg-secret-wax text-secret-paper text-xs relative z-[60]">
-        <div className="max-w-7xl mx-auto px-4 py-2 flex flex-col gap-3 items-center sm:flex-row sm:justify-between">
-          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3">
-            <div className="flex items-center gap-2">
-              <Phone className="h-4 w-4" />
-              <span>Hotline: {HOTLINE}</span>
-            </div>
-            <div className="flex items-center gap-3">
-              {SOCIAL_LINKS.map(({ name, href, Icon }) => (
-                <a
-                  key={name}
-                  href={href}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label={name}
-                  className="p-1 rounded-full hover:bg-white/10 transition"
-                >
-                  {createElement(Icon, { className: "h-4 w-4" })}
-                </a>
-              ))}
-            </div>
-          </div>
+        <div className="max-w-7xl mx-auto px-4 py-2 flex flex-col gap-3 items-center sm:flex-row sm:justify-end">
           <div className="flex items-center justify-center sm:justify-end gap-2">
             {menuConfig.showAffiliate !== false && (
               <Link
@@ -717,21 +687,6 @@ const Header = () => {
                     Đăng nhập
                   </button>
                 )}
-              </div>
-
-              <div className="flex items-center gap-3 pt-4 border-t border-secret-ink/20">
-                {SOCIAL_LINKS.map(({ name, href, Icon }) => (
-                  <a
-                    key={name}
-                    href={href}
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label={name}
-                    className="p-2 rounded-full border border-secret-wax/30 text-secret-ink/70 hover:text-secret-wax hover:border-secret-wax transition"
-                  >
-                    {createElement(Icon, { className: "h-4 w-4" })}
-                  </a>
-                ))}
               </div>
             </div>
           </div>

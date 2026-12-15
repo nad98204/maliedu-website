@@ -15,7 +15,6 @@ import { isCourseEditorPath } from './utils/courseEditorRoute';
 
 /** Chunk riêng: không cần trên funnel hideChrome hoặc tách Meta khỏi entry (giảm JS đầu tải / “unused”). */
 const Footer = lazy(() => import("./components/Footer"));
-const FloatingContact = lazy(() => import("./components/FloatingContact"));
 const FacebookPixelTracker = lazy(() => import("./components/FacebookPixelTracker"));
 
 /** Lazy: gói Firebase/layout admin — không tải trên funnel / khách không vào admin. */
@@ -101,6 +100,27 @@ const PageLoader = () => (
   </div>
 );
 
+const HomeEntry = () => {
+  const { search, hash } = useLocation();
+  const [showHome, setShowHome] = React.useState(null);
+
+  React.useEffect(() => {
+    let active = true;
+    import("./utils/menuConfigService")
+      .then(({ getMenuConfig }) => getMenuConfig())
+      .then((config) => {
+        if (active) setShowHome(config.showHome !== false);
+      })
+      .catch(() => {
+        if (active) setShowHome(false);
+      });
+    return () => { active = false; };
+  }, []);
+
+  if (showHome === null) return <PageLoader />;
+  return showHome ? <Home /> : <Navigate to={{ pathname: "/khoa-hoc", search, hash }} replace />;
+};
+
 const AppShell = () => {
   const location = useLocation();
   useAffiliateTracker();
@@ -158,7 +178,7 @@ const AppShell = () => {
             <Route path="/xem/:fileId" element={<MediaShare />} />
             
             {/* Standard Routes */}
-            <Route path="/" element={<Home />} />
+            <Route path="/" element={<HomeEntry />} />
             <Route path="/gioi-thieu" element={<GioiThieu />} />
             <Route path="/dao-tao" element={<DaoTao />} />
             <Route path="/gioi-thieu/mong-coaching" element={<MongCoaching />} />
@@ -232,11 +252,6 @@ const AppShell = () => {
       </main>
       {!hideChrome && (
         <>
-          <div className={isPlayerRoute ? 'hidden md:block' : ''}>
-            <Suspense fallback={null}>
-              <FloatingContact />
-            </Suspense>
-          </div>
           {!isPlayerRoute && !location.pathname.startsWith('/admin') && (
             <Suspense fallback={null}>
               <BottomNav />

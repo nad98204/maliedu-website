@@ -13,7 +13,7 @@ export const DEFAULT_MENU_CONFIG = {
   showRecruitment: true,
 
   // Thanh điều hướng chính (Main Navbar)
-  showHome: true,
+  showHome: false,
   showAbout: true,
   showTraining: true,
   showOnlineCourses: true,

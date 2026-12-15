@@ -8,7 +8,6 @@ import {
   Target,
 } from "lucide-react";
 import Footer from "../../components/Footer";
-import FloatingContact from "../../components/FloatingContact";
 import ScrollToTop from "../../components/ScrollToTop";
 import { MALI_LOGO_URL } from "../../constants/brandAssets.js";
 
@@ -609,7 +608,6 @@ const DongTienThinhVuongTuBanThe = () => {
         </div>
       </section>
       <Footer />
-      <FloatingContact />
       <ScrollToTop />
     </main>
   );

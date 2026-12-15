@@ -570,7 +570,7 @@ const AdminSettings = () => {
                                     { key: 'showOnlineCourses', label: 'Khóa Học Online', path: '/khoa-hoc', description: 'Trang danh sách khóa học trực tuyến' },
                                     { key: 'showAbout', label: 'Giới thiệu', path: '/gioi-thieu', description: 'Trang thông tin về Mali Edu và Mong Coaching' },
                                     { key: 'showTestimonials', label: 'Cảm nhận học viên', path: '/cam-nhan', description: 'Trang chia sẻ kết quả từ học viên' },
-                                    { key: 'showHome', label: 'Trang chủ', path: '/', description: 'Nút liên kết về trang chủ chính' },
+                                    { key: 'showHome', label: 'Trang chủ', path: '/', description: 'Khi tắt, menu sẽ ẩn Trang chủ và khách vào đường dẫn / sẽ được chuyển đến Khóa Học Online.' },
                                 ].map((item) => {
                                     const isEnabled = menuConfig[item.key] !== false;
 
